@@ -39,13 +39,15 @@ var APP_URL = 'https://script.google.com/macros/s/AKfycbypxkUBo0n_dD90tG9P2K9hp7
 /* ======================================== */
 var f=document.getElementById('app'),sp=document.getElementById('splash'),hp=document.getElementById('help'),off=document.getElementById('off');
 document.getElementById('openDirect').href=APP_URL;
+var isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function go(){
+  if(isIOS&&navigator.onLine){location.replace(APP_URL);return;} // Safari blocks Google sign-in in frames: open app directly
   if(!navigator.onLine){off.style.display='flex';return;}
   off.style.display='none';f.src=APP_URL;
   clearTimeout(go.t);
   go.t=setTimeout(function(){if(!sessionStorage.getItem('hideHelp'))hp.style.display='block';},12000);
 }
-f.addEventListener('load',function(){sp.style.opacity=0;setTimeout(function(){sp.style.display='none';},300);});
+f.addEventListener('load',function(){clearTimeout(go.t);hp.style.display='none';sp.style.opacity=0;setTimeout(function(){sp.style.display='none';},300);});
 document.getElementById('reload').onclick=function(){hp.style.display='none';go();};
 document.getElementById('hide').onclick=function(){hp.style.display='none';sessionStorage.setItem('hideHelp','1');};
 document.getElementById('retry').onclick=go;
