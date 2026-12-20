@@ -1,104 +1,106 @@
 {
- "ui": {
-  "phoneLabel": {
-   "en": "Phone / WhatsApp",
-   "gu": "ફોન / વોટ્સએપ"
-  },
-  "wa": {
-   "en": "Message on WhatsApp",
-   "gu": "વોટ્સએપ પર સંદેશ"
-  },
-  "maps": {
-   "gu": "ગૂગલ મેપ્સ પર દિશા",
-   "en": "Directions on Google Maps"
-  },
-  "cropTag": {
-   "en": "Fresh crop",
-   "gu": "તાજો પાક"
-  },
-  "call": {
-   "gu": "ફોન કરો",
-   "en": "Call"
-  },
-  "madeTag": {
-   "gu": "તૈયાર ઉત્પાદન",
-   "en": "Finished product"
-  },
-  "made": {
-   "gu": "તૈયાર ઉત્પાદનો",
-   "en": "Finished products"
-  },
-  "ask": {
-   "gu": "વોટ્સએપ પર પૂછો",
-   "en": "Ask on WhatsApp"
-  },
-  "all": {
-   "gu": "બધું",
-   "en": "All"
-  },
-  "waLabel": {
-   "gu": "વોટ્સએપ પર ચેટ કરો",
-   "en": "Chat on WhatsApp"
-  },
-  "admin": {
-   "en": "Admin login",
-   "gu": "એડમિન લૉગિન"
-  },
-  "crops": {
-   "en": "Fresh crops",
-   "gu": "તાજો પાક"
-  },
-  "rights": {
-   "en": "All rights reserved.",
-   "gu": "બધા હક્કો અનામત."
+ "brand": {
+  "logo": "logo",
+  "name": {
+   "gu": "જીયા ઓર્ગેનિક્સ",
+   "en": "Jeeya Organics"
   }
+ },
+ "v": 1,
+ "site": {
+  "baseUrl": "https://gspatel60.github.io/jeeya-app/",
+  "erpUrl": "https://script.google.com/macros/s/AKfycbypxkUBo0n_dD90tG9P2K9hp7xtfr7UXAnTnAipQE0oF1o4uHGcTALjUe65Iy_5BuY/exec",
+  "bingVerify": "",
+  "googleVerify": "4OvOWRSAOUQaQWfOL4Ln11iKRDLIobypCPz8bjqMO70"
+ },
+ "theme": {
+  "dark": "#1f4d24",
+  "headingFont": "Fraunces",
+  "buttons": "pill",
+  "bg": "#faf7f0",
+  "bodyFont": "Poppins",
+  "primary": "#2e7d32",
+  "radius": 18
+ },
+ "seo": {
+  "keywords": {
+   "gu": "ગુજરાત ઓર્ગેનિક ખેતર, કુદરતી ખેતી, રસાયણ વગરના શાકભાજી, ઓર્ગેનિક અનાજ કઠોળ, કોલ્ડ પ્રેસ તેલ, ગોળ, ખેતરનો તાજો પાક, જીયા ઓર્ગેનિક્સ",
+   "en": "organic farm Gujarat, natural farming, chemical-free vegetables, organic grains and pulses, cold-pressed oil, jaggery, farm fresh produce, buy organic Gujarat, Jeeya Organics"
+  },
+  "title": {
+   "gu": "જીયા ઓર્ગેનિક્સ | ગુજરાતમાં કુદરતી અને ઓર્ગેનિક ખેતર",
+   "en": "Jeeya Organics | Natural & Organic Farm in Gujarat"
+  },
+  "description": {
+   "en": "Family-run natural and organic farm in Gujarat. Chemical-free vegetables, grains and pulses, cold-pressed oils and jaggery. Order on WhatsApp.",
+   "gu": "ગુજરાતનું પરિવાર દ્વારા ચાલતું કુદરતી અને ઓર્ગેનિક ખેતર. રસાયણ વગરના શાકભાજી, અનાજ-કઠોળ, કોલ્ડ-પ્રેસ તેલ અને ગોળ. વોટ્સએપ પર ઓર્ડર કરો."
+  },
+  "ogImage": "og"
+ },
+ "contact": {
+  "address": {
+   "gu": "રીબડી, અમદાવાદ ",
+   "en": "Ribdi, Ahmedabad"
+  },
+  "phone": "+917226936026",
+  "hours": {
+   "gu": "",
+   "en": ""
+  },
+  "mapsUrl": "https://maps.app.goo.gl/B1NYngw9cgqGD1Jz8",
+  "email": "gspatel60@gmail.com",
+  "region": "Gujarat"
  },
  "sections": [
   {
-   "eyebrow": {
-    "gu": "કુદરતી અને ઓર્ગેનિક ખેતી · ગુજરાત",
-    "en": "Natural & organic farm · Gujarat"
-   },
-   "btn2": {
-    "en": "See our products",
-    "gu": "અમારા ઉત્પાદનો જુઓ"
-   },
-   "text": {
-    "en": "Jeeya Organics is a family-run natural farm. We grow food without chemical fertilizer or pesticide, and sell fresh crops and products made from them straight from the farm.",
-    "gu": "જીયા ઓર્ગેનિક્સ એક પરિવાર દ્વારા ચાલતું કુદરતી ખેતર છે. અમે રાસાયણિક ખાતર અને જંતુનાશક વગર પાક ઉગાડીએ છીએ અને તાજો પાક તથા અમારા પાકમાંથી બનેલી વસ્તુઓ સીધી ખેતરથી વેચીએ છીએ."
-   },
-   "type": "hero",
-   "title": {
-    "gu": "માટીની સંભાળ સાથે કુદરતી રીતે ઉગાડેલું.",
-    "en": "Grown naturally, with care for the soil."
+   "imageAlt": {
+    "en": "Natural farm field at sunrise",
+    "gu": "સૂર્યોદય સમયે કુદરતી ખેતર"
    },
    "nav": {
     "gu": "",
     "en": ""
    },
+   "type": "hero",
+   "title": {
+    "en": "Grown naturally, with care for the soil.",
+    "gu": "માટીની સંભાળ સાથે કુદરતી રીતે ઉગાડેલું."
+   },
+   "show": true,
+   "image": "hero",
    "btn1": {
     "gu": "વોટ્સએપ પર ઓર્ડર કરો",
     "en": "Order on WhatsApp"
    },
-   "image": "hero",
-   "id": "hero",
-   "imageAlt": {
-    "gu": "સૂર્યોદય સમયે કુદરતી ખેતર",
-    "en": "Natural farm field at sunrise"
+   "btn2": {
+    "en": "See our products",
+    "gu": "અમારા ઉત્પાદનો જુઓ"
    },
-   "show": true
+   "id": "hero",
+   "eyebrow": {
+    "en": "Natural & organic farm · Gujarat",
+    "gu": "કુદરતી અને ઓર્ગેનિક ખેતી · ગુજરાત"
+   },
+   "text": {
+    "en": "Jeeya Organics is a family-run natural farm. We grow food without chemical fertilizer or pesticide, and sell fresh crops and products made from them straight from the farm.",
+    "gu": "જીયા ઓર્ગેનિક્સ એક પરિવાર દ્વારા ચાલતું કુદરતી ખેતર છે. અમે રાસાયણિક ખાતર અને જંતુનાશક વગર પાક ઉગાડીએ છીએ અને તાજો પાક તથા અમારા પાકમાંથી બનેલી વસ્તુઓ સીધી ખેતરથી વેચીએ છીએ."
+   }
   },
   {
-   "type": "text",
-   "id": "about",
    "imageAlt": {
     "gu": "સ્વસ્થ માટીમાં ઉગતો છોડ",
     "en": "A young plant growing in healthy soil"
    },
-   "bg": "white",
+   "image": "about",
+   "id": "about",
    "title": {
-    "gu": "અમારી વાર્તા",
-    "en": "Our story"
+    "en": "Our story",
+    "gu": "અમારી વાર્તા"
+   },
+   "bg": "white",
+   "nav": {
+    "en": "About",
+    "gu": "અમારા વિશે"
    },
    "paras": [
     {
@@ -106,132 +108,125 @@
      "gu": "કુદરતી ખેતી એટલે કુદરતની સામે નહીં, કુદરત સાથે કામ કરવું. સ્વસ્થ માટી સ્વસ્થ પાક આપે છે, અને સ્વસ્થ પાક સ્વસ્થ પરિવારને પોષે છે."
     },
     {
-     "gu": "વાવણીથી લણણી સુધી અમારા પાકની સંભાળ સ્થાનિક ખેત કામદારો લે છે, જેમને યોગ્ય મજૂરી આપવામાં આવે છે. તમે જે ખરીદો છો તે સીધું અમારા ખેતરમાંથી આવે છે.",
-     "en": "From sowing to harvest, our crops are tended by local farm workers who are paid fairly. What you buy comes straight from our fields."
+     "en": "From sowing to harvest, our crops are tended by local farm workers who are paid fairly. What you buy comes straight from our fields.",
+     "gu": "વાવણીથી લણણી સુધી અમારા પાકની સંભાળ સ્થાનિક ખેત કામદારો લે છે, જેમને યોગ્ય મજૂરી આપવામાં આવે છે. તમે જે ખરીદો છો તે સીધું અમારા ખેતરમાંથી આવે છે."
     }
    ],
-   "show": true,
-   "image": "about",
-   "nav": {
-    "en": "About",
-    "gu": "અમારા વિશે"
-   }
+   "type": "text",
+   "show": true
   },
   {
    "items": [
     {
-     "image": "veg",
+     "note": {
+      "en": "Picked fresh, grown without chemicals.",
+      "gu": "તાજા તોડેલા, રસાયણ વગર ઉગાડેલા."
+     },
      "name": {
       "gu": "મોસમી શાકભાજી",
       "en": "Seasonal vegetables"
      },
+     "kind": "crop",
      "price": "",
-     "note": {
-      "gu": "તાજા તોડેલા, રસાયણ વગર ઉગાડેલા.",
-      "en": "Picked fresh, grown without chemicals."
-     },
-     "kind": "crop"
+     "image": "veg"
     },
     {
      "image": "grain",
+     "price": "",
+     "kind": "crop",
      "name": {
       "gu": "અનાજ અને કઠોળ",
       "en": "Grains and pulses"
      },
-     "price": "",
-     "kind": "crop",
      "note": {
       "en": "Naturally grown, cleaned and packed.",
       "gu": "કુદરતી રીતે ઉગાડેલા, સાફ કરેલા અને પેક કરેલા."
      }
     },
     {
-     "name": {
-      "gu": "કોલ્ડ-પ્રેસ તેલ",
-      "en": "Cold-pressed oils"
-     },
-     "image": "oil",
+     "kind": "made",
      "price": "",
+     "image": "oil",
      "note": {
       "gu": "અમારા પોતાના પાકમાંથી, ગરમી વગર કાઢેલું.",
       "en": "Pressed from our own crops without heat."
      },
-     "kind": "made"
+     "name": {
+      "gu": "કોલ્ડ-પ્રેસ તેલ",
+      "en": "Cold-pressed oils"
+     }
     },
     {
+     "kind": "made",
+     "note": {
+      "en": "Made from our crops, with no artificial additives.",
+      "gu": "અમારા પાકમાંથી બનાવેલા, કોઈ કૃત્રિમ ઉમેરણ વગર."
+     },
      "image": "jaggery",
      "name": {
       "gu": "ગોળ અને લોટ",
       "en": "Jaggery and flour"
      },
-     "price": "",
-     "kind": "made",
-     "note": {
-      "gu": "અમારા પાકમાંથી બનાવેલા, કોઈ કૃત્રિમ ઉમેરણ વગર.",
-      "en": "Made from our crops, with no artificial additives."
-     }
+     "price": ""
     }
    ],
-   "show": true,
-   "id": "products",
+   "type": "products",
+   "nav": {
+    "en": "Products",
+    "gu": "ઉત્પાદનો"
+   },
    "title": {
     "en": "Our products",
     "gu": "અમારા ઉત્પાદનો"
    },
-   "type": "products",
    "intro": {
     "gu": "ખેતરથી તાજું અને અમારા પોતાના પાકમાંથી બનાવેલું. ઉપલબ્ધતા ઋતુ પ્રમાણે બદલાય છે, તેથી સંદેશ કરીને પૂછો.",
     "en": "Fresh from the field, and made from our own crops. Availability changes with the season, so message us to check."
    },
-   "nav": {
-    "gu": "ઉત્પાદનો",
-    "en": "Products"
-   }
+   "id": "products",
+   "show": true
   },
   {
-   "nav": {
-    "gu": "અમારી રીત",
-    "en": "Our method"
-   },
+   "id": "method",
    "items": [
     {
-     "title": {
-      "gu": "જીવંત માટી",
-      "en": "Living soil"
-     },
      "text": {
       "gu": "અમે માટીને રાસાયણિક ખાતરને બદલે કંપોસ્ટ અને કુદરતી જૈવિક ખાતરથી પોષીએ છીએ.",
       "en": "We feed the soil with compost and natural bio-fertilizers, not chemical fertilizer."
+     },
+     "title": {
+      "gu": "જીવંત માટી",
+      "en": "Living soil"
      }
     },
     {
      "title": {
-      "gu": "કુદરતી જીવાત નિયંત્રણ",
-      "en": "Natural pest care"
+      "en": "Natural pest care",
+      "gu": "કુદરતી જીવાત નિયંત્રણ"
      },
      "text": {
-      "gu": "અમે પાકને કુદરતી અને જૈવિક છંટકાવથી બચાવીએ છીએ, રાસાયણિક જંતુનાશક વગર.",
-      "en": "We protect crops with natural and bio-based sprays, with no chemical pesticide."
+      "en": "We protect crops with natural and bio-based sprays, with no chemical pesticide.",
+      "gu": "અમે પાકને કુદરતી અને જૈવિક છંટકાવથી બચાવીએ છીએ, રાસાયણિક જંતુનાશક વગર."
      }
     },
     {
-     "title": {
-      "en": "Water with care",
-      "gu": "પાણીની કાળજી"
-     },
      "text": {
       "gu": "પાણી બચાવવા અને માટી સાચવવા અમે જરૂર પ્રમાણે જ સિંચાઈ કરીએ છીએ.",
       "en": "We water only as needed, to save water and protect the soil."
+     },
+     "title": {
+      "gu": "પાણીની કાળજી",
+      "en": "Water with care"
      }
     },
     {
-     "title": {
-      "gu": "લોકો સાથે યોગ્ય વ્યવહાર",
-      "en": "Fair to people"
-     },
      "text": {
       "en": "Local workers, fair daily pay, and a farm you are welcome to visit.",
       "gu": "સ્થાનિક કામદારો, યોગ્ય દૈનિક મજૂરી, અને મુલાકાત માટે આવકાર્ય ખેતર."
+     },
+     "title": {
+      "en": "Fair to people",
+      "gu": "લોકો સાથે યોગ્ય વ્યવહાર"
      }
     }
    ],
@@ -240,13 +235,14 @@
     "en": "Our method",
     "gu": "અમારી રીત"
    },
-   "show": true,
-   "id": "method",
-   "type": "cards"
+   "type": "cards",
+   "nav": {
+    "en": "Our method",
+    "gu": "અમારી રીત"
+   },
+   "show": true
   },
   {
-   "show": true,
-   "id": "gallery",
    "items": [
     {
      "alt": {
@@ -256,11 +252,11 @@
      "image": "g1"
     },
     {
+     "image": "g2",
      "alt": {
       "en": "Shade tree on the farm",
       "gu": "ખેતરમાં છાંયડાનું વૃક્ષ"
-     },
-     "image": "g2"
+     }
     },
     {
      "alt": {
@@ -270,34 +266,38 @@
      "image": "g3"
     }
    ],
-   "type": "gallery",
    "nav": {
-    "en": "Gallery",
-    "gu": "ગેલેરી"
+    "gu": "ગેલેરી",
+    "en": "Gallery"
    },
+   "type": "gallery",
+   "id": "gallery",
    "title": {
     "en": "Life on the farm",
     "gu": "ખેતરનું જીવન"
-   }
+   },
+   "show": true
   },
   {
-   "nav": {
-    "en": "FAQ",
-    "gu": "પ્રશ્નો"
-   },
+   "id": "faq",
+   "show": true,
    "title": {
-    "en": "Frequently asked questions",
-    "gu": "વારંવાર પૂછાતા પ્રશ્નો"
+    "gu": "વારંવાર પૂછાતા પ્રશ્નો",
+    "en": "Frequently asked questions"
+   },
+   "nav": {
+    "gu": "પ્રશ્નો",
+    "en": "FAQ"
    },
    "items": [
     {
-     "a": {
-      "en": "No. We use compost, natural bio-fertilizers and bio-based sprays to grow our crops.",
-      "gu": "ના. અમે પાક ઉગાડવા કંપોસ્ટ, કુદરતી જૈવિક ખાતર અને જૈવિક છંટકાવનો ઉપયોગ કરીએ છીએ."
-     },
      "q": {
-      "gu": "શું તમે રાસાયણિક ખાતર કે જંતુનાશક વાપરો છો?",
-      "en": "Do you use chemical fertilizer or pesticide?"
+      "en": "Do you use chemical fertilizer or pesticide?",
+      "gu": "શું તમે રાસાયણિક ખાતર કે જંતુનાશક વાપરો છો?"
+     },
+     "a": {
+      "gu": "ના. અમે પાક ઉગાડવા કંપોસ્ટ, કુદરતી જૈવિક ખાતર અને જૈવિક છંટકાવનો ઉપયોગ કરીએ છીએ.",
+      "en": "No. We use compost, natural bio-fertilizers and bio-based sprays to grow our crops."
      }
     },
     {
@@ -311,123 +311,123 @@
      }
     },
     {
-     "a": {
-      "gu": "તાજા મોસમી શાકભાજી, અનાજ અને કઠોળ, તથા અમારા પાકમાંથી બનેલી વસ્તુઓ જેમ કે કોલ્ડ-પ્રેસ તેલ, ગોળ અને લોટ. યાદી ઋતુ પ્રમાણે બદલાય છે.",
-      "en": "Fresh seasonal vegetables, grains and pulses, and products made from our crops such as cold-pressed oils, jaggery and flour. The list changes with the season."
-     },
      "q": {
       "en": "What products do you offer?",
       "gu": "તમે કયા ઉત્પાદનો આપો છો?"
+     },
+     "a": {
+      "en": "Fresh seasonal vegetables, grains and pulses, and products made from our crops such as cold-pressed oils, jaggery and flour. The list changes with the season.",
+      "gu": "તાજા મોસમી શાકભાજી, અનાજ અને કઠોળ, તથા અમારા પાકમાંથી બનેલી વસ્તુઓ જેમ કે કોલ્ડ-પ્રેસ તેલ, ગોળ અને લોટ. યાદી ઋતુ પ્રમાણે બદલાય છે."
      }
     },
     {
-     "q": {
-      "en": "Can I visit the farm?",
-      "gu": "શું હું ખેતરની મુલાકાત લઈ શકું?"
-     },
      "a": {
       "en": "Yes. Visits are welcome by appointment. Message us on WhatsApp to fix a time.",
       "gu": "હા. અગાઉથી નક્કી કરીને મુલાકાત આવકાર્ય છે. સમય નક્કી કરવા વોટ્સએપ પર સંદેશ કરો."
+     },
+     "q": {
+      "en": "Can I visit the farm?",
+      "gu": "શું હું ખેતરની મુલાકાત લઈ શકું?"
      }
     },
     {
+     "a": {
+      "en": "Ask us on WhatsApp whether we can deliver to your area.",
+      "gu": "તમારા વિસ્તારમાં ડિલિવરી થઈ શકે કે નહીં તે વોટ્સએપ પર પૂછો."
+     },
      "q": {
       "gu": "શું તમે ડિલિવરી કરો છો?",
       "en": "Do you deliver?"
-     },
-     "a": {
-      "gu": "તમારા વિસ્તારમાં ડિલિવરી થઈ શકે કે નહીં તે વોટ્સએપ પર પૂછો.",
-      "en": "Ask us on WhatsApp whether we can deliver to your area."
      }
     }
    ],
-   "type": "faq",
-   "id": "faq",
-   "show": true
+   "type": "faq"
   },
   {
-   "id": "contact",
-   "image": "g1",
-   "show": true,
-   "bg": "white",
-   "title": {
-    "en": "Visit or order",
-    "gu": "મુલાકાત અથવા ઓર્ડર"
-   },
    "nav": {
     "en": "Contact",
     "gu": "સંપર્ક"
    },
    "type": "contact",
+   "id": "contact",
+   "title": {
+    "en": "Visit or order",
+    "gu": "મુલાકાત અથવા ઓર્ડર"
+   },
+   "bg": "white",
+   "show": true,
    "text": {
-    "gu": "વોટ્સએપ પર સંદેશ કરો અથવા ફોન કરો. ખેતરની મુલાકાત અગાઉથી નક્કી કરીને આવકાર્ય છે.",
-    "en": "Message us on WhatsApp or call. Farm visits are welcome by appointment."
-   }
+    "en": "Message us on WhatsApp or call. Farm visits are welcome by appointment.",
+    "gu": "વોટ્સએપ પર સંદેશ કરો અથવા ફોન કરો. ખેતરની મુલાકાત અગાઉથી નક્કી કરીને આવકાર્ય છે."
+   },
+   "image": "g1"
   }
  ],
- "seo": {
-  "description": {
-   "gu": "ગુજરાતનું પરિવાર દ્વારા ચાલતું કુદરતી અને ઓર્ગેનિક ખેતર. રસાયણ વગરના શાકભાજી, અનાજ-કઠોળ, કોલ્ડ-પ્રેસ તેલ અને ગોળ. વોટ્સએપ પર ઓર્ડર કરો.",
-   "en": "Family-run natural and organic farm in Gujarat. Chemical-free vegetables, grains and pulses, cold-pressed oils and jaggery. Order on WhatsApp."
+ "ui": {
+  "made": {
+   "en": "Finished products",
+   "gu": "તૈયાર ઉત્પાદનો"
   },
-  "keywords": {
-   "gu": "ગુજરાત ઓર્ગેનિક ખેતર, કુદરતી ખેતી, રસાયણ વગરના શાકભાજી, ઓર્ગેનિક અનાજ કઠોળ, કોલ્ડ પ્રેસ તેલ, ગોળ, ખેતરનો તાજો પાક, જીયા ઓર્ગેનિક્સ",
-   "en": "organic farm Gujarat, natural farming, chemical-free vegetables, organic grains and pulses, cold-pressed oil, jaggery, farm fresh produce, buy organic Gujarat, Jeeya Organics"
+  "cropTag": {
+   "en": "Fresh crop",
+   "gu": "તાજો પાક"
   },
-  "title": {
-   "en": "Jeeya Organics | Natural & Organic Farm in Gujarat",
-   "gu": "જીયા ઓર્ગેનિક્સ | ગુજરાતમાં કુદરતી અને ઓર્ગેનિક ખેતર"
+  "waLabel": {
+   "en": "Chat on WhatsApp",
+   "gu": "વોટ્સએપ પર ચેટ કરો"
   },
-  "ogImage": "og"
- },
- "theme": {
-  "headingFont": "Fraunces",
-  "primary": "#2e7d32",
-  "bodyFont": "Poppins",
-  "dark": "#1f4d24",
-  "radius": 18,
-  "buttons": "pill",
-  "bg": "#faf7f0"
- },
- "images": {
-  "g3": "img/g3.svg",
-  "logo": "icon-192.png",
-  "grain": "img/grain.svg",
-  "jaggery": "img/jaggery.svg",
-  "og": "og-image.png",
-  "g2": "img/g2.svg",
-  "about": "img/about.svg",
-  "g1": "img/g1.svg",
-  "hero": "img/hero.svg",
-  "oil": "img/oil.svg",
-  "veg": "img/veg.svg"
- },
- "site": {
-  "erpUrl": "https://script.google.com/macros/s/AKfycbypxkUBo0n_dD90tG9P2K9hp7xtfr7UXAnTnAipQE0oF1o4uHGcTALjUe65Iy_5BuY/exec",
-  "googleVerify": "4OvOWRSAOUQaQWfOL4Ln11iKRDLIobypCPz8bjqMO70",
-  "bingVerify": "",
-  "baseUrl": "https://gspatel60.github.io/jeeya-app/"
- },
- "brand": {
-  "logo": "logo",
-  "name": {
-   "gu": "જીયા ઓર્ગેનિક્સ",
-   "en": "Jeeya Organics"
+  "rights": {
+   "gu": "બધા હક્કો અનામત.",
+   "en": "All rights reserved."
+  },
+  "admin": {
+   "gu": "એડમિન લૉગિન",
+   "en": "Admin login"
+  },
+  "madeTag": {
+   "gu": "તૈયાર ઉત્પાદન",
+   "en": "Finished product"
+  },
+  "maps": {
+   "en": "Directions on Google Maps",
+   "gu": "ગૂગલ મેપ્સ પર દિશા"
+  },
+  "wa": {
+   "en": "Message on WhatsApp",
+   "gu": "વોટ્સએપ પર સંદેશ"
+  },
+  "crops": {
+   "gu": "તાજો પાક",
+   "en": "Fresh crops"
+  },
+  "call": {
+   "gu": "ફોન કરો",
+   "en": "Call"
+  },
+  "ask": {
+   "en": "Ask on WhatsApp",
+   "gu": "વોટ્સએપ પર પૂછો"
+  },
+  "phoneLabel": {
+   "en": "Phone / WhatsApp",
+   "gu": "ફોન / વોટ્સએપ"
+  },
+  "all": {
+   "en": "All",
+   "gu": "બધું"
   }
  },
- "contact": {
-  "hours": {
-   "gu": "",
-   "en": ""
-  },
-  "address": {
-   "gu": "રીબડી, અમદાવાદ ",
-   "en": "Ribdi, Ahmedabad"
-  },
-  "mapsUrl": "https://maps.app.goo.gl/XakyhUpcVuQd61YV6",
-  "phone": "+917226936026",
-  "email": "gspatel60@gmail.com",
-  "region": "Gujarat"
- },
- "v": 1
+ "images": {
+  "g2": "img/g2.svg",
+  "about": "img/about.svg",
+  "grain": "img/grain.svg",
+  "g1": "img/g1.svg",
+  "hero": "img/hero.svg",
+  "logo": "icon-192.png",
+  "og": "og-image.png",
+  "oil": "img/oil.svg",
+  "g3": "img/g3.svg",
+  "veg": "img/veg.svg",
+  "jaggery": "img/jaggery.svg"
+ }
 }
