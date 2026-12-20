@@ -41,7 +41,9 @@ var f=document.getElementById('app'),sp=document.getElementById('splash'),hp=doc
 document.getElementById('openDirect').href=APP_URL;
 var isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function go(){
-  if(isIOS&&navigator.onLine){location.replace(APP_URL);return;} // Safari blocks Google sign-in in frames: open app directly
+  // Open the app directly (top-level). Embedding it in a frame makes Apps Script slow and breaks Google sign-in on iPhone.
+  // To test the old framed mode, add ?frame=1 to the address.
+  if(navigator.onLine&&!/[?&]frame=1/.test(location.search)){location.replace(APP_URL);return;}
   if(!navigator.onLine){off.style.display='flex';return;}
   off.style.display='none';f.src=APP_URL;
   clearTimeout(go.t);
