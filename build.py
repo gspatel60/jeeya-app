@@ -3,6 +3,8 @@
 Run:  python3 build.py        To use a custom domain later, change BASE below and run it again."""
 import re, json, html, os
 BASE = 'https://gspatel60.github.io/jeeya-app/'   # must end with /
+# Paste your Google Search Console / Bing verification codes here (only the code, not the whole tag), then run build.py
+GOOGLE_VERIFY, BING_VERIFY = '', ''
 PHONE_INTL, PHONE_TEXT = '+917226936026', '+91 72269 36026'
 SITE = {
  'en': dict(lang='en', title='Jeeya Organics | Natural & Organic Farm in Gujarat',
@@ -11,6 +13,8 @@ SITE = {
  'gu': dict(lang='gu', title='જીયા ઓર્ગેનિક્સ | ગુજરાતમાં કુદરતી અને ઓર્ગેનિક ખેતર',
    desc='ગુજરાતનું પરિવાર દ્વારા ચાલતું કુદરતી અને ઓર્ગેનિક ખેતર. રસાયણ વગરના શાકભાજી, અનાજ-કઠોળ, કોલ્ડ-પ્રેસ તેલ અને ગોળ. વોટ્સએપ પર ઓર્ડર કરો.',
    og_locale='gu_IN', og_alt='en_IN', name='જીયા ઓર્ગેનિક્સ', og_title='જીયા ઓર્ગેનિક્સ | કુદરતી અને ઓર્ગેનિક ખેતર')}
+KW = {'en': 'organic farm Gujarat, natural farming, chemical-free vegetables, organic grains and pulses, cold-pressed oil, jaggery, farm fresh produce, buy organic Gujarat, Jeeya Organics',
+      'gu': 'ગુજરાત ઓર્ગેનિક ખેતર, કુદરતી ખેતી, રસાયણ વગરના શાકભાજી, ઓર્ગેનિક અનાજ કઠોળ, કોલ્ડ પ્રેસ તેલ, ગોળ, ખેતરનો તાજો પાક, જીયા ઓર્ગેનિક્સ'}
 FAQ = [
  (('Do you use chemical fertilizer or pesticide?','No. We use compost, natural bio-fertilizers and bio-based sprays to grow our crops.'),
   ('શું તમે રાસાયણિક ખાતર કે જંતુનાશક વાપરો છો?','ના. અમે પાક ઉગાડવા કંપોસ્ટ, કુદરતી જૈવિક ખાતર અને જૈવિક છંટકાવનો ઉપયોગ કરીએ છીએ.')),
@@ -49,13 +53,20 @@ def head(lang):
 <link rel="alternate" hreflang="en" href="{BASE}">
 <link rel="alternate" hreflang="gu" href="{BASE}gu/">
 <link rel="alternate" hreflang="x-default" href="{BASE}">
-<meta name="theme-color" content="#2e7d32">
+<meta name="theme-color" content="#2e7d32"><meta name="color-scheme" content="light">
+<meta name="application-name" content="Jeeya Organics"><meta name="apple-mobile-web-app-title" content="Jeeya Organics">
+<meta name="author" content="Jeeya Organics"><meta name="publisher" content="Jeeya Organics"><meta name="generator" content="Jeeya build.py">
+<meta name="keywords" content="{e(KW[lang])}">
+<meta name="format-detection" content="telephone=yes,address=no,email=no">
+<meta name="geo.region" content="IN-GJ"><meta name="geo.placename" content="Gujarat"><meta name="language" content="{d['lang']}"><meta http-equiv="content-language" content="{d['lang']}">
+<meta name="rating" content="general"><meta name="distribution" content="global">
+{('<meta name="google-site-verification" content="'+e(GOOGLE_VERIFY)+'">') if GOOGLE_VERIFY else ''}{('<meta name="msvalidate.01" content="'+e(BING_VERIFY)+'">') if BING_VERIFY else ''}
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://drive.google.com https://lh3.googleusercontent.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'none'; base-uri 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Jeeya Organics">
 <meta property="og:title" content="{e(d['og_title'])}"><meta property="og:description" content="{e(d['desc'])}">
 <meta property="og:url" content="{u}"><meta property="og:image" content="{BASE}og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{e('Natural farm field at sunrise' if lang=='en' else 'સૂર્યોદય સમયે કુદરતી ખેતર')}">
+<meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="{e('Natural farm field at sunrise' if lang=='en' else 'સૂર્યોદય સમયે કુદરતી ખેતર')}">
 <meta property="og:locale" content="{d['og_locale']}"><meta property="og:locale:alternate" content="{d['og_alt']}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(d['og_title'])}"><meta name="twitter:description" content="{e(d['desc'])}"><meta name="twitter:image" content="{BASE}og-image.png">
 <link rel="icon" type="image/svg+xml" href="{{{{ROOT}}}}favicon.svg"><link rel="apple-touch-icon" href="{{{{ROOT}}}}apple-touch-icon.png">
