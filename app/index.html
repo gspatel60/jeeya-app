@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeeya Organics ERP</title>
+<meta name="theme-color" content="#2e7d32">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jeeya ERP">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+html,body{margin:0;height:100%;background:#2e7d32;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff}
+#splash{position:fixed;inset:0;background:#2e7d32;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;z-index:5;transition:opacity .3s}
+#splash img{width:96px;height:96px;border-radius:22px}
+.spin{width:34px;height:34px;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+#help,#off{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));background:#263238;color:#fff;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.4;z-index:10;display:none;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#off{inset:0;border-radius:0;background:#fff;color:#1d2621;text-align:center;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-size:15px}
+button,a.b{background:#2e7d32;color:#fff;border:0;border-radius:8px;padding:8px 12px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block;margin:6px 6px 0 0}
+button.g{background:#546e7a}
+</style>
+</head>
+<body>
+<div id="splash"><img src="icon-192.png" alt=""><b style="font-size:18px">Jeeya Organics</b><div class="spin"></div></div>
+<iframe id="app" title="Jeeya Organics ERP" allow="clipboard-write; fullscreen" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<div id="help">
+  Not loading, or Google sign-in is blocked on this phone?
+  <div><a class="b" id="openDirect" href="#">Open directly</a><button id="reload" class="g">Reload</button><button id="hide" class="g">Hide</button></div>
+</div>
+<div id="off"><div style="font-size:42px">📵</div><b>No internet</b><span>Jeeya ERP reads and writes your Google Sheet live,<br>so it needs a connection.</span><button id="retry">Try again</button></div>
+<script>
+/* ===== ONLY SETTING YOU EVER CHANGE ===== */
+var APP_URL = 'https://script.google.com/macros/s/AKfycbypxkUBo0n_dD90tG9P2K9hp7xtfr7UXAnTnAipQE0oF1o4uHGcTALjUe65Iy_5BuY/exec';
+/* ======================================== */
+var f=document.getElementById('app'),sp=document.getElementById('splash'),hp=document.getElementById('help'),off=document.getElementById('off');
+document.getElementById('openDirect').href=APP_URL;
+var isIOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function go(){
+  // Open the app directly (top-level). Embedding it in a frame makes Apps Script slow and breaks Google sign-in on iPhone.
+  // To test the old framed mode, add ?frame=1 to the address.
+  if(navigator.onLine&&!/[?&]frame=1/.test(location.search)){location.replace(APP_URL);return;}
+  if(!navigator.onLine){off.style.display='flex';return;}
+  off.style.display='none';f.src=APP_URL;
+  clearTimeout(go.t);
+  go.t=setTimeout(function(){if(!sessionStorage.getItem('hideHelp'))hp.style.display='block';},12000);
+}
+f.addEventListener('load',function(){clearTimeout(go.t);hp.style.display='none';sp.style.opacity=0;setTimeout(function(){sp.style.display='none';},300);});
+document.getElementById('reload').onclick=function(){hp.style.display='none';go();};
+document.getElementById('hide').onclick=function(){hp.style.display='none';sessionStorage.setItem('hideHelp','1');};
+document.getElementById('retry').onclick=go;
+window.addEventListener('online',go);
+window.addEventListener('offline',function(){off.style.display='flex';});
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+go();
+</script>
+</body>
+</html>
