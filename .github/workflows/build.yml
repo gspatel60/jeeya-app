@@ -1,0 +1,23 @@
+name: Rebuild website
+on:
+  push:
+    branches: [main]
+    paths: ['content.json', 'build.py', 'src/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 build.py
+      - name: Save rebuilt pages
+        run: |
+          git config user.name "Jeeya site builder"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Rebuild website from content.json" && git push)

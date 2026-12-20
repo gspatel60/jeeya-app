@@ -1,13 +1,8 @@
-# Jeeya Organics: farm website + ERP install page
+# Jeeya Organics website + ERP install page
 
-- `/` (index.html): public farm website, English and Gujarati, static and responsive.
-- `/app/`: installable "Jeeya ERP" page. Opens the ERP directly. Not listed in search.
-- Only the website photos can be changed, from ERP > Settings > Website photos.
-- Settings you may change live at the top of the script in `index.html` (`CONFIG`): ERP link, photos link, Google Maps link.
-- Default pictures are in `img/`. Replace any file with one of the same name to change a default.
-- To change the app icon: replace `logo.svg`, run `python3 make-icons.py`, copy the PNGs into `app/` as well.
-
-## Search (SEO)
-- Two real pages: `/` (English) and `/gu/` (Gujarati), linked with hreflang, each with its own title, description, canonical link, social-share card and structured data (business, website, FAQ).
-- `index.html` and `gu/index.html` are generated. Edit `src/index.template.html` or `build.py`, then run `python3 build.py`.
-- With a custom domain: change `BASE` in `build.py`, run it, upload, then add the site to Google Search Console and submit `sitemap.xml`.
+- `/` English site, `/gu/` Gujarati site (both generated), `/app/` installable ERP page (not in search).
+- Everything on the site comes from `content.json`. You edit it in the ERP: Settings > Website builder > Publish.
+- `build.py` turns `content.json` into the two pages, `sitemap.xml` and `robots.txt`. A GitHub Action (`.github/workflows/build.yml`) runs it automatically whenever `content.json` changes.
+- Pictures you upload are copied by Publish into `img/u/`. Built-in pictures are in `img/`.
+- Manual build: `python3 build.py`. App icon: replace `logo.svg`, run `python3 make-icons.py`, copy PNGs to `app/`.
+- Custom domain: in the builder set Contact & search > Website address, publish, then add the domain in GitHub Settings > Pages.
