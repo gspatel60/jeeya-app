@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /app/
+Disallow: /jeeya-app/app/
 Sitemap: https://gspatel60.github.io/jeeya-app/sitemap.xml
